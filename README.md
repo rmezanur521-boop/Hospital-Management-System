@@ -40,78 +40,6 @@ A modern, desktop-based **Hospital Management System** built with **Python**, **
 
 ---
 
-## 📁 Project Structure
-
-hospital_management/
-│
-├── main.py                          # App entry point
-├── requirements.txt                 # All dependencies
-├── config.py                        # DB config
-├── reset_admin.py                   # Admin password reset utility
-│
-├── database/
-│   ├── connection.py                # PostgreSQL connection manager
-│   └── schema.sql                   # Full database schema
-│
-├── auth/
-│   └── auth_manager.py             # Login, sessions, bcrypt hashing
-│
-├── ui/
-│   ├── login_window.py             # Login screen
-│   ├── register_window.py          # Registration screen
-│   ├── dashboard.py                # Role-based main dashboard
-│   ├── admin/
-│   │   ├── admin_panel.py          # Admin home + stats
-│   │   ├── manage_users.py         # User & role management
-│   │   └── manage_appointments.py  # Approve / cancel appointments
-│   ├── doctor/
-│   │   ├── doctor_panel.py         # Doctor home + stats
-│   │   ├── doctor_profile.py       # Profile + photo upload
-│   │   └── doctor_appointments.py  # View & complete appointments
-│   └── patient/
-│       ├── patient_panel.py        # Patient home + stats
-│       ├── patient_profile.py      # Health profile management
-│       ├── patient_appointments.py # Book & view appointments
-│       └── patient_prescriptions.py# Upload & view prescriptions
-│
-├── utils/
-│   ├── image_handler.py            # Image save, resize, display
-│   └── validators.py               # Input validation helpers
-│
-└── assets/
-├── uploads/
-│   ├── prescriptions/          # Stored prescription images
-│   └── doctor_photos/          # Doctor profile photos
-└── default_avatar.png          # Default user avatar
-
----
-
-## ⚙️ Installation & Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/your-username/hospital-management-system.git
-cd hospital-management-system
-```
-
-### 2. Create a Virtual Environment (Recommended)
-
-```bash
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
 
 ### 4. Set Up PostgreSQL Database
 
@@ -135,11 +63,7 @@ DB_CONFIG = {
 }
 ```
 
-### 6. Create Asset Folders
 
-```bash
-mkdir -p assets/uploads/prescriptions assets/uploads/doctor_photos
-```
 
 ### 7. Run the Application
 
